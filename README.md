@@ -1,6 +1,6 @@
 # BrittonsBash Web
 
-Next.js 15 and React web applications for Scotland's Mountains Web.
+Next.js 15 and React web application for Scotland's Mountains Web.
 
 ## Config
 

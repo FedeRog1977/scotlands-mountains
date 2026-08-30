@@ -17,6 +17,7 @@
       "~/components/templates": ["./src/components/templates/index.ts"],
       "~/constants": ["./src/constants/index.ts"],
       "~/facade": ["./src/facade/index.ts"],
+      "~/forks/*": ["./src/forks/*"],
       "~/schema/*": ["./src/schema/*/index.ts"],
       "~/types": ["./src/types/index.ts"],
       "~/utils": ["./src/utils/index.ts"],

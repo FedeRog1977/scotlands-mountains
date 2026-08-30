@@ -1,6 +1,6 @@
 /* eslint-disable @typescript-eslint/no-non-null-assertion, @typescript-eslint/consistent-type-assertions */
 
-import dayjs from './get-extended-day-js.js';
+import dayjs from '~/forks/get-extended-day-js.js';
 
 export const getParsedDate = <T = string | boolean>(
   date: Date,
