@@ -1,6 +1,8 @@
 import { ReactElement } from 'react';
 import { getRandomValueOfArray } from '~/utils';
 
+export const dynamic = 'force-dynamic';
+
 const Page = async (): Promise<ReactElement> => {
   // eslint-disable-next-line @typescript-eslint/no-unsafe-assignment
   const response1 = await fetch('http://localhost:3000/api/munros/names', {
