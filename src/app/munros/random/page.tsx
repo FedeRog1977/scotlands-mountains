@@ -36,6 +36,14 @@ const Page = async (): Promise<ReactElement> => {
     prominence: number;
     isolation: number;
     summit: string;
+    images: {
+      summit: string;
+      to: string;
+      from: string;
+      closeUp: string;
+      randomHighlight: string;
+      hotFemaleCompanion: string;
+    };
     // eslint-disable-next-line @typescript-eslint/no-unsafe-member-access
   } = response2.body;
 

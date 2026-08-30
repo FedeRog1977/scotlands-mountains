@@ -4,6 +4,9 @@ const nodeModulesPath = new URL('./node_modules', import.meta.url).pathname;
 const nextConfig = {
   // basePath: '',
   reactStrictMode: true,
+  images: {
+    domains: ['lewisbritton.com'],
+  },
   webpack: (config) => ({
     ...config,
     resolve: {
