@@ -1,6 +1,7 @@
 import { baseUrls } from '~/constants';
 import { OpenWeatherServiceClient } from '~/services/open-weather';
 import { OrdnanceSurveyServiceClient } from '~/services/ordnance-survey';
+import { ScotlandsMountainsServiceClient } from '~/services/scotlands-mountains';
 import { ValidatorAjv } from '~/services/validator-ajv';
 import { Implementation as ImplementationClient } from './client/implementation.js';
 import { Interface } from './interface.js';
@@ -24,9 +25,15 @@ const getFacade = (): Interface => {
     apiKey: process.env.OS_API_KEY,
   });
 
+  const scotlandsMountainsServiceClient = new ScotlandsMountainsServiceClient({
+    baseUrl: process.env.SCOTLANDS_MOUNTAINS_SERVICE_BASE_URL,
+    validator: validatorAjv,
+  });
+
   return new ImplementationClient({
     openWeatherService: openWeatherServiceClient,
     ordnanceSurveyService: ordnanceSurveyServiceClient,
+    scotlandsMountainsService: scotlandsMountainsServiceClient,
   });
 };
 

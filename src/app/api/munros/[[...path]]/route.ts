@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server.js';
 import { getSanitizedUrlGaelicEnglishString } from '~/utils';
 
 // @ts-expect-error: this is fine
-import munroData from '../../../../data/munros.json'; // with { type:"json" };
+import munroData from '../../../../data/mountains/munros.json'; // with { type:"json" };
 
 export const GET = (request: NextRequest): Response => {
   try {

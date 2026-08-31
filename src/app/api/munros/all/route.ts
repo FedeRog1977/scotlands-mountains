@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server.js';
 
 // @ts-expect-error: this is fine
-import munroData from '../../../../data/munros.json'; // with { type:"json" };
+import munroData from '../../../../data/mountains/munros.json'; // with { type:"json" };
 
 export const GET = (): Response => {
   try {
