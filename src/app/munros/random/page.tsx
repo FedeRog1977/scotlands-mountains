@@ -15,7 +15,7 @@ const Page = async (): Promise<ReactElement> => {
   const munroId = paths[randomValueOfArray] ?? '';
   const munro = await facade.getMunro(munroId);
 
-  return <>Random Munro: {JSON.stringify(munro)}</>;
+  return <>Munro: {JSON.stringify(munro)}</>;
 };
 
 export default Page;

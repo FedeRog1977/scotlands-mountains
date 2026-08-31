@@ -19,12 +19,32 @@ const Page = async ({ params }: PageProps): Promise<ReactElement> => {
   const munro = await facade.getMunro(munroId);
 
   return (
-    <>
-      Path Munro: {JSON.stringify(munro)}
+    <div>
+      Munro: {JSON.stringify(munro)}
       <br />
       {/* @ts-expect-error: this is fine */}
-      <Image src={munro.images.hotFemaleCompanion} width={800} height={600} alt="munro-image" />
-    </>
+      <Image src={munro.images.closeUp} width={800} height={600} alt="close-up-munro-image" />
+      {/* @ts-expect-error: this is fine */}
+      <Image src={munro.images.from} width={800} height={600} alt="from-munro-image" />
+      {/* @ts-expect-error: this is fine */}
+      <Image
+        src={munro.images.hotFemaleCompanion}
+        width={800}
+        height={600}
+        alt="hot-female-companion-munro-image"
+      />
+      {/* @ts-expect-error: this is fine */}
+      <Image
+        src={munro.images.randomHighlight}
+        width={800}
+        height={600}
+        alt="random-highlight-munro-image"
+      />
+      {/* @ts-expect-error: this is fine */}
+      <Image src={munro.images.summit} width={800} height={600} alt="summit-munro-image" />
+      {/* @ts-expect-error: this is fine */}
+      <Image src={munro.images.to} width={800} height={600} alt="to-munro-image" />
+    </div>
   );
 };
 
